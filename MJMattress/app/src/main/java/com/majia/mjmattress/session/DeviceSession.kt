@@ -40,7 +40,7 @@ import kotlin.random.Random
 object DeviceSession {
 
     private const val TAG = "Ble"
-    private const val BROKER = "tcp://47.106.22.233:1883"
+    private const val BROKER = "tcp://47.107.92.138:11883"
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private var client: DeviceClient? = null

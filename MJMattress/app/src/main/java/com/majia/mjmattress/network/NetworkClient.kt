@@ -14,7 +14,7 @@ import java.net.ConnectException
 import java.util.concurrent.TimeUnit
 
 object NetworkClient {
-    internal const val BASE_URL = "https://api.sennix-core.com/"
+    internal const val BASE_URL = "http://47.107.92.138:18080/"
     private const val TIMEOUT_SECONDS = 15L
 
     private val okHttpClient: OkHttpClient by lazy {

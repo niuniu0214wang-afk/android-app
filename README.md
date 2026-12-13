@@ -2,6 +2,8 @@
 
 完整安卓客户端源码，当前版本 1.0.12。仓库同时包含 App 和它依赖的硬件公共库，首次 clone 无需再下载其他源码仓库。
 
+`develop/原有服务器` 分支使用与 iOS 正常连接一致的原有服务器：HTTP API 为 `http://47.107.92.138:18080/`，MQTT 为 `tcp://47.107.92.138:11883`。安卓 MQTT 首次连接和重连共用这一地址。
+
 ```text
 MJMattress/             Android App（在 Android Studio 中打开此目录）
 mattress-device-core/   BLE、MQTT、硬件协议公共库
