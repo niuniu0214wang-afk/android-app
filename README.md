@@ -14,8 +14,7 @@ mattress-device-core/   BLE、MQTT、硬件协议公共库
 ## 编译环境
 
 - Android Studio：安装支持 Android Gradle Plugin 9.1.1 的版本。
-- JDK 21：用于运行 Gradle。Android Studio 自带的 JBR 21 也可使用。
-- JDK 17：公共库 `protocol` 模块的 Java toolchain。请另行安装，并让 Gradle 能发现它；必要时在个人 `~/.gradle/gradle.properties` 中设置 `org.gradle.java.installations.paths` 为本机 JDK 17 路径。
+- JDK 21：用于运行 Gradle 和编译公共库。Android Studio 自带的 JBR 21 也可使用，无需另外安装 JDK 17；公共库生成的字节码仍以 Java 17 为目标。
 - Android SDK Platform API 37、Build Tools 36.0.0、Platform Tools；Android Studio 同步时可提示补装缺失组件。
 - Gradle 9.6.0 已由仓库中的 Wrapper 固定，无需单独安装 Gradle。
 - 首次构建需要联网下载 Gradle 和 Google Maven、Maven Central、JitPack 依赖。Wrapper 当前使用腾讯镜像；若所在网络无法访问，可将两个工程的 `gradle/wrapper/gradle-wrapper.properties` 中 `distributionUrl` 改为 `https\://services.gradle.org/distributions/gradle-9.6.0-bin.zip`，保留 SHA-256 校验值。
