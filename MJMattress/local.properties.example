@@ -1,0 +1,9 @@
+# Copy to local.properties and set your Android SDK location (use forward slashes).
+# Android Studio can also create local.properties automatically.
+sdk.dir=C:/Users/YOUR_USER/AppData/Local/Android/Sdk
+
+# Only required for signed release builds. Obtain the existing mattress.p12
+# and these values securely from the project owner. Never commit them.
+# MATTRESS_STORE_PASSWORD=
+# MATTRESS_KEY_ALIAS=mattress
+# MATTRESS_KEY_PASSWORD=

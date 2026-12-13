@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <!-- Mattress opening outward to represent a stretch. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M9,12 L23,12 Q25,12 25,14 L25,21 Q25,23 23,23 L9,23 Q7,23 7,21 L7,14 Q7,12 9,12 Z M11,17.5 L21,17.5 M11,8 L7,8 L7,4 M7,8 L12,3 M21,8 L25,8 L25,4 M25,8 L20,3" />
+</vector>

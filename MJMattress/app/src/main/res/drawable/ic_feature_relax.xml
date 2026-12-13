@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <!-- A calm reclining curve above the mattress. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M5,18 Q11,13 16,18 Q21,23 27,18 M6,22 L26,22 Q27,22 27,23 L27,25 Q27,26 26,26 L6,26 Q5,26 5,25 L5,23 Q5,22 6,22 Z M10,10 Q8,12 10,14 M16,7 Q14,10 16,12 M22,10 Q20,12 22,14" />
+</vector>

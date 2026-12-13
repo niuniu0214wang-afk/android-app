@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <!-- Traveling pressure waves across a mattress surface. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M4,12 Q8,8 12,12 Q16,16 20,12 Q24,8 28,12 M4,17 Q8,13 12,17 Q16,21 20,17 Q24,13 28,17 M5,23 L27,23 M7,26 L25,26" />
+</vector>

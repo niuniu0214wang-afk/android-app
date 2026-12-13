@@ -1,0 +1,27 @@
+# Local SDK paths, signing credentials and keys
+**/local.properties
+*.p12
+*.jks
+*.keystore
+*.pem
+.env
+.env.*
+!.env.example
+
+# Generated output and IDE state
+**/.gradle*/
+**/.kotlin/
+**/.idea/
+**/.run/
+**/build/
+**/.isolated-build/
+**/.manual-layout-build/
+**/.externalNativeBuild/
+**/.cxx/
+*.iml
+*.apk
+*.aab
+*.zip
+*.log
+.DS_Store
+Thumbs.db

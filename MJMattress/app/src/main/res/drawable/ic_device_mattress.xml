@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- A freestanding mattress: quilted top and a visible side gusset. -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M4,15 L13.5,7.5 Q14.5,6.7 16,7.2 L27.5,11.2 Q29,11.7 29,13.2 L29,18 Q29,19 28,19.8 L18,26 Q17,26.7 15.5,26.2 L4,22.2 Q3,21.8 3,20.5 L3,17 Q3,15.8 4,15 Z M3.5,16 L15.8,20.4 Q17,20.8 18,20.1 L28.5,13 M17,20.7 L17,26.4 M9.5,11 L23,15.8 M14,8 L27.5,12.7 M5.5,14.1 L19,18.9" />
+</vector>

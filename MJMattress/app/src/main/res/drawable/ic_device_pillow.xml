@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Soft raised corners, curved sides and an inset pillow seam. -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M4,7.5 Q9,9 16,8 Q23,7 28,7.5 Q26,12 28,16 Q26,20 28,24.5 Q22,23 16,24 Q9,25 4,24.5 Q6,20 4,16 Q6,12 4,7.5 Z M8,11.5 Q16,13 24,11.5 M8,20.5 Q16,19 24,20.5" />
+</vector>

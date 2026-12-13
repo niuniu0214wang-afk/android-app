@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <!-- Side bolsters curling inward around the sleeper. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M8,9 Q4,11 4,16 Q4,21 8,23 L11,21 M24,9 Q28,11 28,16 Q28,21 24,23 L21,21 M11,12 Q16,16 21,12 M11,12 L11,19 Q16,23 21,19 L21,12 M12,26 L20,26" />
+</vector>
